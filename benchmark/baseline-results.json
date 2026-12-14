@@ -1,0 +1,356 @@
+{
+  "schema_version": "sci-resolve-benchmark-results/0.1",
+  "recorded_at": "2026-12-14T07:05:56.110356+00:00",
+  "source_base_commit": "823b996d65a421a4400882b1f22423c7db517b9a",
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "review_status": "agent_adjudicated",
+  "cases": 12,
+  "known_positive_targets": 10,
+  "negative_identity_cases": 2,
+  "notes": [
+    "Seed-scoped recall; precision counts unique asserted triples. Unknown predictions are not treated as false positives.",
+    "All frozen participants use the same corpus, captured inputs, depth 0, max_nodes 12, and reverse lookup enabled.",
+    "Frozen HTTP counts are replay operations, not network requests. Live gold-evidence rechecks are separate from resolver requests.",
+    "No participant asserted adjudicated identity edges; a false_merge_count of 0 does not establish a zero false-merge rate.",
+    "This pilot neither measures general recall nor establishes statistical superiority. External OpenAlex, reconciliation-pipeline, and LLM runs are not included."
+  ],
+  "implementation_files_sha256": {
+    "Cargo.toml": "050a04db42d5c51989837fdfae275e191af307fe6275e7479c5ded9c2279a23b",
+    "Cargo.lock": "88067b90ad5744361be8f0a57f55b41d2ae213041e218330c0b3742fa80b2ef6",
+    "src/benchmark.rs": "5d7cd475b35693e97025a71138adc5424088c26361e4f87f818c73060b28bb19",
+    "src/http.rs": "2d5a78a2ada5b2fb0aefa4e97b7b9764127b1bc19595cedecfd75479e5ee47d0",
+    "src/id.rs": "5e2bba752252a327868cd3dbac7675e21c6f7b646f2bc91f6b2f1b979b38cc56",
+    "src/lib.rs": "3fa62cf99775c7299858e75183cfe17e55c569fec18d55d3c34060370f41f394",
+    "src/main.rs": "041a5660245c61d6d696f7379a56b95304d58426c5acdd901c0dab8fda3bc875",
+    "src/model.rs": "65579808f1d21fea4ca8e05173398762f4a92a09613bc37210d6f6b9a54124a4",
+    "src/providers/arxiv.rs": "cdf99d22fa646cceebe34d3951c6647f4514a51bcf3dd9bf88e464c7f168eec2",
+    "src/providers/crossref.rs": "8237897d5ce3c13acd57e1e7c4398b8b90252ed0d56fd29b07656ad252287bfd",
+    "src/providers/datacite.rs": "0f0eeec94c72a341ec21c1a40d1029b39f7981908526531a1e739efb48163083",
+    "src/providers/github.rs": "93211c084947586ccbdf4a2db708f2e64031ed110db4e8ce8910132059f60e26",
+    "src/providers/mod.rs": "60f8726489f59a0d7e724b287b767b0716bcaee9f57ef1f69145d1a3af85b75c",
+    "src/resolver.rs": "fa5e0414cfc296a8201534a4070d5da6c7c6201d4231d7d4d4d33b4a32d82553"
+  },
+  "frozen_runs": [
+    {
+      "schema_version": "sci-resolve-benchmark/0.1",
+      "baseline": "federation",
+      "evaluation_scope": "seed_scoped_recall_unique_triple_precision",
+      "known_positive_edges": 10,
+      "recovered_positive_edges": 5,
+      "false_merges": 0,
+      "abstentions": 5,
+      "unknown_predictions": 4,
+      "precision_adjudicated": 1.0,
+      "known_edge_recall": 0.5,
+      "unsupported_seeds": 0,
+      "errored_cases": 0,
+      "errored_runs": 0,
+      "incomplete": false,
+      "total_cases": 12,
+      "unique_seeds": 10,
+      "total_api_calls": 20,
+      "depth": 0,
+      "coverage": 0.5833333333333334,
+      "execution": {
+        "captured_response_count": 25,
+        "corpus_sha256": "b70780bfad4eb912927977e7dfc78a9deb3c8efab0754a5cdb6ecf56da285c95",
+        "evaluator": {
+          "name": "sci-resolve",
+          "version": "0.1.0"
+        },
+        "fixture_file": "benchmark/fixtures/http.jsonl",
+        "fixtures_sha256": "cd4221144bea418a232cd3278f1cfce7836cf04d7ae129ee743f8d3270476bef",
+        "mode": "frozen",
+        "network_requests": 0,
+        "options": {
+          "depth": 0,
+          "max_nodes": 12,
+          "reverse": true
+        },
+        "predictor": {
+          "baseline": "federation",
+          "name": "sci-resolve",
+          "version": "0.1.0"
+        },
+        "replayed_http_requests": 20
+      },
+      "precision_numerator": 5,
+      "precision_denominator": 5,
+      "returned_unique_edges": 9,
+      "identity_denominator": 0,
+      "false_merge_rate_adjudicated": null,
+      "prediction_adjudication_coverage": 0.5555555555555556,
+      "evidence_supported_predictions": 5,
+      "evidence_unreviewed_predictions": 4,
+      "case_outcomes": {
+        "bioconductor-limma-repository": "abstained",
+        "bioconductor-deseq2-repository": "abstained",
+        "joss-recipies-description": "abstained",
+        "joss-kmhelpers-description": "abstained",
+        "joss-sourmash-description": "unadjudicated_or_other_relation",
+        "zenodo-umap-first-version": "recovered",
+        "zenodo-umap-second-version": "recovered",
+        "zenodo-artifact-lifecycle-version": "recovered",
+        "zenodo-kmhelpers-version": "recovered",
+        "zenodo-sourmash-version": "recovered",
+        "zenodo-umap-distinct-release-identity": "abstained",
+        "zenodo-umap-release-concept-identity": "unadjudicated_or_other_relation"
+      },
+      "command": "cargo run --locked -- benchmark benchmark/cases.jsonl --frozen --baseline federation"
+    },
+    {
+      "schema_version": "sci-resolve-benchmark/0.1",
+      "baseline": "datacite",
+      "evaluation_scope": "seed_scoped_recall_unique_triple_precision",
+      "known_positive_edges": 10,
+      "recovered_positive_edges": 5,
+      "false_merges": 0,
+      "abstentions": 6,
+      "unknown_predictions": 2,
+      "precision_adjudicated": 1.0,
+      "known_edge_recall": 0.5,
+      "unsupported_seeds": 0,
+      "errored_cases": 0,
+      "errored_runs": 0,
+      "incomplete": false,
+      "total_cases": 12,
+      "unique_seeds": 10,
+      "total_api_calls": 10,
+      "depth": 0,
+      "coverage": 0.5,
+      "execution": {
+        "captured_response_count": 25,
+        "corpus_sha256": "b70780bfad4eb912927977e7dfc78a9deb3c8efab0754a5cdb6ecf56da285c95",
+        "evaluator": {
+          "name": "sci-resolve",
+          "version": "0.1.0"
+        },
+        "fixture_file": "benchmark/fixtures/http.jsonl",
+        "fixtures_sha256": "cd4221144bea418a232cd3278f1cfce7836cf04d7ae129ee743f8d3270476bef",
+        "mode": "frozen",
+        "network_requests": 0,
+        "options": {
+          "depth": 0,
+          "max_nodes": 12,
+          "reverse": true
+        },
+        "predictor": {
+          "baseline": "datacite",
+          "name": "sci-resolve",
+          "version": "0.1.0"
+        },
+        "replayed_http_requests": 10
+      },
+      "precision_numerator": 5,
+      "precision_denominator": 5,
+      "returned_unique_edges": 7,
+      "identity_denominator": 0,
+      "false_merge_rate_adjudicated": null,
+      "prediction_adjudication_coverage": 0.7142857142857143,
+      "evidence_supported_predictions": 5,
+      "evidence_unreviewed_predictions": 2,
+      "case_outcomes": {
+        "bioconductor-limma-repository": "abstained",
+        "bioconductor-deseq2-repository": "abstained",
+        "joss-recipies-description": "abstained",
+        "joss-kmhelpers-description": "abstained",
+        "joss-sourmash-description": "abstained",
+        "zenodo-umap-first-version": "recovered",
+        "zenodo-umap-second-version": "recovered",
+        "zenodo-artifact-lifecycle-version": "recovered",
+        "zenodo-kmhelpers-version": "recovered",
+        "zenodo-sourmash-version": "recovered",
+        "zenodo-umap-distinct-release-identity": "abstained",
+        "zenodo-umap-release-concept-identity": "unadjudicated_or_other_relation"
+      },
+      "command": "cargo run --locked -- benchmark benchmark/cases.jsonl --frozen --baseline datacite"
+    },
+    {
+      "schema_version": "sci-resolve-benchmark/0.1",
+      "baseline": "github",
+      "evaluation_scope": "seed_scoped_recall_unique_triple_precision",
+      "known_positive_edges": 10,
+      "recovered_positive_edges": 0,
+      "false_merges": 0,
+      "abstentions": 4,
+      "unknown_predictions": 2,
+      "precision_adjudicated": null,
+      "known_edge_recall": 0.0,
+      "unsupported_seeds": 5,
+      "errored_cases": 0,
+      "errored_runs": 0,
+      "incomplete": false,
+      "total_cases": 12,
+      "unique_seeds": 10,
+      "total_api_calls": 10,
+      "depth": 0,
+      "coverage": 0.08333333333333333,
+      "execution": {
+        "captured_response_count": 25,
+        "corpus_sha256": "b70780bfad4eb912927977e7dfc78a9deb3c8efab0754a5cdb6ecf56da285c95",
+        "evaluator": {
+          "name": "sci-resolve",
+          "version": "0.1.0"
+        },
+        "fixture_file": "benchmark/fixtures/http.jsonl",
+        "fixtures_sha256": "cd4221144bea418a232cd3278f1cfce7836cf04d7ae129ee743f8d3270476bef",
+        "mode": "frozen",
+        "network_requests": 0,
+        "options": {
+          "depth": 0,
+          "max_nodes": 12,
+          "reverse": true
+        },
+        "predictor": {
+          "baseline": "github",
+          "name": "sci-resolve",
+          "version": "0.1.0"
+        },
+        "replayed_http_requests": 10
+      },
+      "precision_numerator": 0,
+      "precision_denominator": 0,
+      "returned_unique_edges": 2,
+      "identity_denominator": 0,
+      "false_merge_rate_adjudicated": null,
+      "prediction_adjudication_coverage": 0.0,
+      "evidence_supported_predictions": 0,
+      "evidence_unreviewed_predictions": 2,
+      "case_outcomes": {
+        "bioconductor-limma-repository": "abstained",
+        "bioconductor-deseq2-repository": "abstained",
+        "joss-recipies-description": "abstained",
+        "joss-kmhelpers-description": "abstained",
+        "joss-sourmash-description": "unadjudicated_or_other_relation",
+        "zenodo-umap-first-version": "unsupported_seed",
+        "zenodo-umap-second-version": "unsupported_seed",
+        "zenodo-artifact-lifecycle-version": "unsupported_seed",
+        "zenodo-kmhelpers-version": "unsupported_seed",
+        "zenodo-sourmash-version": "unsupported_seed",
+        "zenodo-umap-distinct-release-identity": "unsupported_seed",
+        "zenodo-umap-release-concept-identity": "unsupported_seed"
+      },
+      "command": "cargo run --locked -- benchmark benchmark/cases.jsonl --frozen --baseline github"
+    },
+    {
+      "schema_version": "sci-resolve-benchmark/0.1",
+      "baseline": "crossref",
+      "evaluation_scope": "seed_scoped_recall_unique_triple_precision",
+      "known_positive_edges": 10,
+      "recovered_positive_edges": 0,
+      "false_merges": 0,
+      "abstentions": 7,
+      "unknown_predictions": 0,
+      "precision_adjudicated": null,
+      "known_edge_recall": 0.0,
+      "unsupported_seeds": 5,
+      "errored_cases": 0,
+      "errored_runs": 0,
+      "incomplete": false,
+      "total_cases": 12,
+      "unique_seeds": 10,
+      "total_api_calls": 5,
+      "depth": 0,
+      "coverage": 0.0,
+      "execution": {
+        "captured_response_count": 25,
+        "corpus_sha256": "b70780bfad4eb912927977e7dfc78a9deb3c8efab0754a5cdb6ecf56da285c95",
+        "evaluator": {
+          "name": "sci-resolve",
+          "version": "0.1.0"
+        },
+        "fixture_file": "benchmark/fixtures/http.jsonl",
+        "fixtures_sha256": "cd4221144bea418a232cd3278f1cfce7836cf04d7ae129ee743f8d3270476bef",
+        "mode": "frozen",
+        "network_requests": 0,
+        "options": {
+          "depth": 0,
+          "max_nodes": 12,
+          "reverse": true
+        },
+        "predictor": {
+          "baseline": "crossref",
+          "name": "sci-resolve",
+          "version": "0.1.0"
+        },
+        "replayed_http_requests": 5
+      },
+      "precision_numerator": 0,
+      "precision_denominator": 0,
+      "returned_unique_edges": 0,
+      "identity_denominator": 0,
+      "false_merge_rate_adjudicated": null,
+      "prediction_adjudication_coverage": null,
+      "evidence_supported_predictions": 0,
+      "evidence_unreviewed_predictions": 0,
+      "case_outcomes": {
+        "bioconductor-limma-repository": "unsupported_seed",
+        "bioconductor-deseq2-repository": "unsupported_seed",
+        "joss-recipies-description": "unsupported_seed",
+        "joss-kmhelpers-description": "unsupported_seed",
+        "joss-sourmash-description": "unsupported_seed",
+        "zenodo-umap-first-version": "abstained",
+        "zenodo-umap-second-version": "abstained",
+        "zenodo-artifact-lifecycle-version": "abstained",
+        "zenodo-kmhelpers-version": "abstained",
+        "zenodo-sourmash-version": "abstained",
+        "zenodo-umap-distinct-release-identity": "abstained",
+        "zenodo-umap-release-concept-identity": "abstained"
+      },
+      "command": "cargo run --locked -- benchmark benchmark/cases.jsonl --frozen --baseline crossref"
+    }
+  ],
+  "live_acceptance": {
+    "command": "cargo run --locked -- benchmark benchmark/cases.jsonl --live",
+    "report": "recorded-runs/live-2026-12-14.json",
+    "exit_code": 1,
+    "incomplete": true,
+    "execution": {
+      "corpus_sha256": "b70780bfad4eb912927977e7dfc78a9deb3c8efab0754a5cdb6ecf56da285c95",
+      "evaluator": {
+        "name": "sci-resolve",
+        "version": "0.1.0"
+      },
+      "evidence_http_requests": 11,
+      "gold_modified": false,
+      "mode": "live",
+      "network_requests": 31,
+      "options": {
+        "depth": 0,
+        "max_nodes": 12,
+        "reverse": true
+      },
+      "predictor": {
+        "baseline": "federation",
+        "name": "sci-resolve",
+        "version": "0.1.0"
+      },
+      "resolver_http_requests": 20
+    },
+    "errored_cases": 6,
+    "errored_runs": 6,
+    "drift": {
+      "unchanged": 13,
+      "unavailable": 3
+    },
+    "quality_comparison_eligible": false,
+    "note": "The incomplete live run validates failure reporting, not resolver quality. Connection timeouts remain visible; unchanged evidence excludes unavailable sources. Frozen results above are the complete reproducible comparison.",
+    "followup_connectivity_checks": [
+      {
+        "source": "https://joss.theoj.org/papers/10.21105/joss.06830",
+        "http_status": 200,
+        "curl_exit_code": 0,
+        "elapsed_seconds": 6.41,
+        "identifier_matches": true
+      },
+      {
+        "source": "https://api.datacite.org/dois/10.5281/zenodo.800648",
+        "http_status": 200,
+        "curl_exit_code": 0,
+        "elapsed_seconds": 4.838,
+        "identifier_matches": true
+      }
+    ],
+    "followup_note": "Focused parallel retries with the unchanged Curl configuration succeeded. This supports transient connection failure, without locating its cause or completing/replacing the original live benchmark."
+  }
+}

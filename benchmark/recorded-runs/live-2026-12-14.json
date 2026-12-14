@@ -1,0 +1,781 @@
+{
+  "abstention_rate": 0.16666666666666666,
+  "abstentions": 2,
+  "baseline": "federation",
+  "cases": [
+    {
+      "errors": [
+        "github https://api.github.com/repos/smythlab/limma: transport_error (curl exit Some(28): curl: (28) Connection timed out after 8002 milliseconds)"
+      ],
+      "id": "bioconductor-limma-repository",
+      "label": "positive",
+      "outcome": "error",
+      "pair_predictions": 0,
+      "recovered": false,
+      "seed": "https://github.com/smythlab/limma",
+      "unsupported_seed": false
+    },
+    {
+      "errors": [],
+      "id": "bioconductor-deseq2-repository",
+      "label": "positive",
+      "outcome": "abstained",
+      "pair_predictions": 0,
+      "recovered": false,
+      "seed": "https://github.com/thelovelab/deseq2",
+      "unsupported_seed": false
+    },
+    {
+      "errors": [
+        "github https://api.github.com/repos/rvandewater/recipies: transport_error (curl exit Some(28): curl: (28) Connection timed out after 8002 milliseconds)",
+        "datacite_reverse https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%22https%3A%2F%2Fgithub.com%2Frvandewater%2Frecipies%22+OR+url%3A%22https%3A%2F%2Fgithub.com%2Frvandewater%2Frecipies%22&page%5Bsize%5D=25: transport_error (curl exit Some(28): curl: (28) Connection timed out after 8002 milliseconds)"
+      ],
+      "id": "joss-recipies-description",
+      "label": "positive",
+      "outcome": "error",
+      "pair_predictions": 0,
+      "recovered": false,
+      "seed": "https://github.com/rvandewater/recipies",
+      "unsupported_seed": false
+    },
+    {
+      "errors": [
+        "github_cff https://api.github.com/repos/sebllns/kmhelpers/contents/CITATION.cff: transport_error (curl exit Some(28): curl: (28) Connection timed out after 8003 milliseconds)",
+        "datacite_reverse https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%22https%3A%2F%2Fgithub.com%2Fsebllns%2Fkmhelpers%22+OR+url%3A%22https%3A%2F%2Fgithub.com%2Fsebllns%2Fkmhelpers%22&page%5Bsize%5D=25: transport_error (curl exit Some(28): curl: (28) Connection timed out after 8002 milliseconds)"
+      ],
+      "id": "joss-kmhelpers-description",
+      "label": "positive",
+      "outcome": "error",
+      "pair_predictions": 0,
+      "recovered": false,
+      "seed": "https://github.com/sebllns/kmhelpers",
+      "unsupported_seed": false
+    },
+    {
+      "errors": [],
+      "id": "joss-sourmash-description",
+      "label": "positive",
+      "outcome": "unadjudicated_or_other_relation",
+      "pair_predictions": 1,
+      "recovered": false,
+      "seed": "https://github.com/sourmash-bio/sourmash",
+      "unsupported_seed": false
+    },
+    {
+      "errors": [],
+      "id": "zenodo-umap-first-version",
+      "label": "positive",
+      "outcome": "recovered",
+      "pair_predictions": 1,
+      "recovered": true,
+      "seed": "https://doi.org/10.5281/zenodo.60943",
+      "unsupported_seed": false
+    },
+    {
+      "errors": [
+        "datacite https://api.datacite.org/dois/10.5281/zenodo.800648: transport_error (curl exit Some(28): curl: (28) Connection timed out after 8002 milliseconds)"
+      ],
+      "id": "zenodo-umap-second-version",
+      "label": "positive",
+      "outcome": "error",
+      "pair_predictions": 0,
+      "recovered": false,
+      "seed": "https://doi.org/10.5281/zenodo.800648",
+      "unsupported_seed": false
+    },
+    {
+      "errors": [],
+      "id": "zenodo-artifact-lifecycle-version",
+      "label": "positive",
+      "outcome": "recovered",
+      "pair_predictions": 1,
+      "recovered": true,
+      "seed": "https://doi.org/10.5281/zenodo.22009399",
+      "unsupported_seed": false
+    },
+    {
+      "errors": [
+        "datacite https://api.datacite.org/dois/10.5281/zenodo.23888768: transport_error (curl exit Some(28): curl: (28) Connection timed out after 8002 milliseconds)"
+      ],
+      "id": "zenodo-kmhelpers-version",
+      "label": "positive",
+      "outcome": "error",
+      "pair_predictions": 0,
+      "recovered": false,
+      "seed": "https://doi.org/10.5281/zenodo.23888768",
+      "unsupported_seed": false
+    },
+    {
+      "errors": [
+        "datacite https://api.datacite.org/dois/10.5281/zenodo.11557883: transport_error (curl exit Some(28): curl: (28) Connection timed out after 8002 milliseconds)"
+      ],
+      "id": "zenodo-sourmash-version",
+      "label": "positive",
+      "outcome": "error",
+      "pair_predictions": 0,
+      "recovered": false,
+      "seed": "https://doi.org/10.5281/zenodo.11557883",
+      "unsupported_seed": false
+    },
+    {
+      "errors": [],
+      "id": "zenodo-umap-distinct-release-identity",
+      "label": "negative",
+      "outcome": "abstained",
+      "pair_predictions": 0,
+      "recovered": false,
+      "seed": "https://doi.org/10.5281/zenodo.60943",
+      "unsupported_seed": false
+    },
+    {
+      "errors": [],
+      "id": "zenodo-umap-release-concept-identity",
+      "label": "negative",
+      "outcome": "unadjudicated_or_other_relation",
+      "pair_predictions": 1,
+      "recovered": false,
+      "seed": "https://doi.org/10.5281/zenodo.60943",
+      "unsupported_seed": false
+    }
+  ],
+  "closed_candidate": {
+    "adjudicated_identity_claims": 0,
+    "adjudicated_predictions": 2,
+    "ambiguous_predictions": 0,
+    "contradicted_predictions": 0,
+    "correct_predictions": 2,
+    "evidence_adjudication_coverage": 0.6666666666666666,
+    "evidence_precision_adjudicated": 1.0,
+    "evidence_supported_predictions": 2,
+    "evidence_unreviewed_predictions": 1,
+    "evidence_unsupported_predictions": 0,
+    "false_merge_rate_adjudicated": null,
+    "false_merges": 0,
+    "high_confidence_adjudicated_identity_claims": 0,
+    "high_confidence_false_merge_rate_adjudicated": null,
+    "high_confidence_false_merges": 0,
+    "high_confidence_identity_adjudication_coverage": null,
+    "high_confidence_identity_claims": 0,
+    "high_confidence_threshold": 0.9,
+    "high_confidence_unknown_identity_claims": 0,
+    "known_edge_recall": 0.2,
+    "known_positive_edges": 10,
+    "per_relation": {
+      "described_by": {
+        "adjudicated_predictions": 0,
+        "contradicted_predictions": 0,
+        "correct_predictions": 0,
+        "known_edge_recall": 0.0,
+        "known_positive_edges": 3,
+        "precision_adjudicated": null,
+        "recovered_positive_edges": 0,
+        "unknown_predictions": 0
+      },
+      "preferred_citation": {
+        "adjudicated_predictions": 0,
+        "contradicted_predictions": 0,
+        "correct_predictions": 0,
+        "known_edge_recall": null,
+        "known_positive_edges": 0,
+        "precision_adjudicated": null,
+        "recovered_positive_edges": 0,
+        "unknown_predictions": 1
+      },
+      "repository_of": {
+        "adjudicated_predictions": 0,
+        "contradicted_predictions": 0,
+        "correct_predictions": 0,
+        "known_edge_recall": 0.0,
+        "known_positive_edges": 2,
+        "precision_adjudicated": null,
+        "recovered_positive_edges": 0,
+        "unknown_predictions": 0
+      },
+      "version_of": {
+        "adjudicated_predictions": 2,
+        "contradicted_predictions": 0,
+        "correct_predictions": 2,
+        "known_edge_recall": 0.4,
+        "known_positive_edges": 5,
+        "precision_adjudicated": 1.0,
+        "recovered_positive_edges": 2,
+        "unknown_predictions": 0
+      }
+    },
+    "precision_adjudicated": 1.0,
+    "prediction_adjudication_coverage": 0.6666666666666666,
+    "recovered_positive_edges": 2,
+    "returned_edges": 3,
+    "unknown_identity_claims": 0,
+    "unknown_predictions": 1,
+    "unsupported_claim_rate": 0.0
+  },
+  "coverage": 0.3333333333333333,
+  "covered_cases": 4,
+  "depth": 0,
+  "drift": [
+    {
+      "case_id": "bioconductor-limma-repository",
+      "comparison_kind": "named_link",
+      "detail": null,
+      "expected_projection_sha256": "6515e9f32b7a92f23229dc3253d7ad9ba02ce4600e071b287a07152f637a4697",
+      "expected_sha256": "6515e9f32b7a92f23229dc3253d7ad9ba02ce4600e071b287a07152f637a4697",
+      "field": "URL",
+      "observed_excerpts": [
+        "https://github.com/SmythLab/limma"
+      ],
+      "observed_projection_sha256": [
+        "6515e9f32b7a92f23229dc3253d7ad9ba02ce4600e071b287a07152f637a4697"
+      ],
+      "source": "https://bioconductor.org/packages/limma/",
+      "status": "unchanged"
+    },
+    {
+      "case_id": "bioconductor-deseq2-repository",
+      "comparison_kind": "named_link",
+      "detail": null,
+      "expected_projection_sha256": "691de6e6ad7691bafb7a0de99c73b221edc1fa0f7aa8f2dd9420cfe411351ea5",
+      "expected_sha256": "691de6e6ad7691bafb7a0de99c73b221edc1fa0f7aa8f2dd9420cfe411351ea5",
+      "field": "URL",
+      "observed_excerpts": [
+        "https://github.com/thelovelab/DESeq2"
+      ],
+      "observed_projection_sha256": [
+        "691de6e6ad7691bafb7a0de99c73b221edc1fa0f7aa8f2dd9420cfe411351ea5"
+      ],
+      "source": "https://bioconductor.org/packages/DESeq2/",
+      "status": "unchanged"
+    },
+    {
+      "case_id": "joss-recipies-description",
+      "comparison_kind": "named_link",
+      "detail": null,
+      "expected_projection_sha256": "45ab6c01f46c1d12f217fc16a314e0aff4f52711eb113b29fae51cab15f32307",
+      "expected_sha256": "45ab6c01f46c1d12f217fc16a314e0aff4f52711eb113b29fae51cab15f32307",
+      "field": "Software repository",
+      "observed_excerpts": [
+        "https://github.com/rvandewater/ReciPies"
+      ],
+      "observed_projection_sha256": [
+        "45ab6c01f46c1d12f217fc16a314e0aff4f52711eb113b29fae51cab15f32307"
+      ],
+      "source": "https://joss.theoj.org/papers/10.21105/joss.09261",
+      "status": "unchanged"
+    },
+    {
+      "case_id": "joss-kmhelpers-description",
+      "comparison_kind": "named_link",
+      "detail": null,
+      "expected_projection_sha256": "48032a7d5d4af7c20a97073ab8922df6e9239cf84e9c04151ea3ee19602872fd",
+      "expected_sha256": "48032a7d5d4af7c20a97073ab8922df6e9239cf84e9c04151ea3ee19602872fd",
+      "field": "Software repository",
+      "observed_excerpts": [
+        "https://github.com/sebllns/kmhelpers"
+      ],
+      "observed_projection_sha256": [
+        "48032a7d5d4af7c20a97073ab8922df6e9239cf84e9c04151ea3ee19602872fd"
+      ],
+      "source": "https://joss.theoj.org/papers/10.21105/joss.11287",
+      "status": "unchanged"
+    },
+    {
+      "case_id": "joss-sourmash-description",
+      "comparison_kind": "named_link",
+      "detail": "curl exit Some(28): curl: (28) Connection timed out after 8002 milliseconds",
+      "expected_projection_sha256": null,
+      "expected_sha256": "225ea3b611a49d3ca9da499e4bf8d28d2c7bccc8fd6e1d00ced9331c16d4964d",
+      "field": "Software repository",
+      "observed_excerpts": [],
+      "observed_projection_sha256": [],
+      "source": "https://joss.theoj.org/papers/10.21105/joss.06830",
+      "status": "unavailable"
+    },
+    {
+      "case_id": "zenodo-umap-first-version",
+      "comparison_kind": "relation_identifier_type_and_direction",
+      "detail": null,
+      "expected_projection_sha256": "a5f29555fc067497651bff8772647da5c9052a711b4ecb661378beb4fd4a2911",
+      "expected_sha256": "a5f29555fc067497651bff8772647da5c9052a711b4ecb661378beb4fd4a2911",
+      "field": "attributes.relatedIdentifiers[0]",
+      "observed_excerpts": [
+        "{\"relatedIdentifier\":\"10.5281/zenodo.705645\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsVersionOf\"}"
+      ],
+      "observed_projection_sha256": [
+        "a5f29555fc067497651bff8772647da5c9052a711b4ecb661378beb4fd4a2911"
+      ],
+      "source": "https://api.datacite.org/dois/10.5281/zenodo.60943",
+      "status": "unchanged"
+    },
+    {
+      "case_id": "zenodo-umap-second-version",
+      "comparison_kind": "relation_identifier_type_and_direction",
+      "detail": "curl exit Some(28): curl: (28) Connection timed out after 8002 milliseconds",
+      "expected_projection_sha256": null,
+      "expected_sha256": "a5f29555fc067497651bff8772647da5c9052a711b4ecb661378beb4fd4a2911",
+      "field": "attributes.relatedIdentifiers[0]",
+      "observed_excerpts": [],
+      "observed_projection_sha256": [],
+      "source": "https://api.datacite.org/dois/10.5281/zenodo.800648",
+      "status": "unavailable"
+    },
+    {
+      "case_id": "zenodo-artifact-lifecycle-version",
+      "comparison_kind": "relation_identifier_type_and_direction",
+      "detail": null,
+      "expected_projection_sha256": "5db1b4fdec84de4988a8808ed2c32525d399f37d65041574813d9c25bdb59963",
+      "expected_sha256": "0ea2b26b1d9285245377e6a1679a143d12b203e41884c5a8e06a923351547d77",
+      "field": "attributes.relatedIdentifiers[2]",
+      "observed_excerpts": [
+        "{\"relatedIdentifier\":\"10.5281/zenodo.21711431\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsVersionOf\"}"
+      ],
+      "observed_projection_sha256": [
+        "5db1b4fdec84de4988a8808ed2c32525d399f37d65041574813d9c25bdb59963"
+      ],
+      "source": "https://api.datacite.org/dois/10.5281/zenodo.22009399",
+      "status": "unchanged"
+    },
+    {
+      "case_id": "zenodo-kmhelpers-version",
+      "comparison_kind": "relation_identifier_type_and_direction",
+      "detail": null,
+      "expected_projection_sha256": "8745624894a1ffec8861cbe8ca3e5edbe6779280a30c613777b613ce2385c240",
+      "expected_sha256": "8745624894a1ffec8861cbe8ca3e5edbe6779280a30c613777b613ce2385c240",
+      "field": "attributes.relatedIdentifiers[1]",
+      "observed_excerpts": [
+        "{\"relatedIdentifier\":\"10.5281/zenodo.23730969\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsVersionOf\"}"
+      ],
+      "observed_projection_sha256": [
+        "8745624894a1ffec8861cbe8ca3e5edbe6779280a30c613777b613ce2385c240"
+      ],
+      "source": "https://api.datacite.org/dois/10.5281/zenodo.23888768",
+      "status": "unchanged"
+    },
+    {
+      "case_id": "zenodo-sourmash-version",
+      "comparison_kind": "relation_identifier_type_and_direction",
+      "detail": null,
+      "expected_projection_sha256": "4578db7decb56b7e2ae957d24f62136c9bbccd9113d6953752eccf7a807203e8",
+      "expected_sha256": "4578db7decb56b7e2ae957d24f62136c9bbccd9113d6953752eccf7a807203e8",
+      "field": "attributes.relatedIdentifiers[1]",
+      "observed_excerpts": [
+        "{\"relatedIdentifier\":\"10.5281/zenodo.595354\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsVersionOf\"}"
+      ],
+      "observed_projection_sha256": [
+        "4578db7decb56b7e2ae957d24f62136c9bbccd9113d6953752eccf7a807203e8"
+      ],
+      "source": "https://api.datacite.org/dois/10.5281/zenodo.11557883",
+      "status": "unchanged"
+    },
+    {
+      "case_id": "zenodo-umap-distinct-release-identity",
+      "comparison_kind": "relation_identifier_type_and_direction",
+      "detail": null,
+      "expected_projection_sha256": "a5f29555fc067497651bff8772647da5c9052a711b4ecb661378beb4fd4a2911",
+      "expected_sha256": "a5f29555fc067497651bff8772647da5c9052a711b4ecb661378beb4fd4a2911",
+      "field": "attributes.relatedIdentifiers[0]",
+      "observed_excerpts": [
+        "{\"relatedIdentifier\":\"10.5281/zenodo.705645\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsVersionOf\"}"
+      ],
+      "observed_projection_sha256": [
+        "a5f29555fc067497651bff8772647da5c9052a711b4ecb661378beb4fd4a2911"
+      ],
+      "source": "https://api.datacite.org/dois/10.5281/zenodo.60943",
+      "status": "unchanged"
+    },
+    {
+      "case_id": "zenodo-umap-distinct-release-identity",
+      "comparison_kind": "relation_identifier_type_and_direction",
+      "detail": "curl exit Some(28): curl: (28) Connection timed out after 8002 milliseconds",
+      "expected_projection_sha256": null,
+      "expected_sha256": "a5f29555fc067497651bff8772647da5c9052a711b4ecb661378beb4fd4a2911",
+      "field": "attributes.relatedIdentifiers[0]",
+      "observed_excerpts": [],
+      "observed_projection_sha256": [],
+      "source": "https://api.datacite.org/dois/10.5281/zenodo.800648",
+      "status": "unavailable"
+    },
+    {
+      "case_id": "zenodo-umap-distinct-release-identity",
+      "comparison_kind": "relation_identifier_type_and_direction",
+      "detail": null,
+      "expected_projection_sha256": "ed2bf104d42bbe3a3f1dcd20c02f359bb65822e1082e1d9571e67b5d161d4f8b",
+      "expected_sha256": "ed2bf104d42bbe3a3f1dcd20c02f359bb65822e1082e1d9571e67b5d161d4f8b",
+      "field": "attributes.relatedIdentifiers[0]",
+      "observed_excerpts": [
+        "{\"relatedIdentifier\":\"10.5281/zenodo.60943\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"HasVersion\"}"
+      ],
+      "observed_projection_sha256": [
+        "ed2bf104d42bbe3a3f1dcd20c02f359bb65822e1082e1d9571e67b5d161d4f8b"
+      ],
+      "source": "https://api.datacite.org/dois/10.5281/zenodo.705645",
+      "status": "unchanged"
+    },
+    {
+      "case_id": "zenodo-umap-distinct-release-identity",
+      "comparison_kind": "relation_identifier_type_and_direction",
+      "detail": null,
+      "expected_projection_sha256": "7e5611ae5596bc03d5e5b83f56913d8875496d94b90943e9622133833251d06d",
+      "expected_sha256": "7e5611ae5596bc03d5e5b83f56913d8875496d94b90943e9622133833251d06d",
+      "field": "attributes.relatedIdentifiers[1]",
+      "observed_excerpts": [
+        "{\"relatedIdentifier\":\"10.5281/zenodo.800648\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"HasVersion\"}"
+      ],
+      "observed_projection_sha256": [
+        "7e5611ae5596bc03d5e5b83f56913d8875496d94b90943e9622133833251d06d"
+      ],
+      "source": "https://api.datacite.org/dois/10.5281/zenodo.705645",
+      "status": "unchanged"
+    },
+    {
+      "case_id": "zenodo-umap-release-concept-identity",
+      "comparison_kind": "relation_identifier_type_and_direction",
+      "detail": null,
+      "expected_projection_sha256": "a5f29555fc067497651bff8772647da5c9052a711b4ecb661378beb4fd4a2911",
+      "expected_sha256": "a5f29555fc067497651bff8772647da5c9052a711b4ecb661378beb4fd4a2911",
+      "field": "attributes.relatedIdentifiers[0]",
+      "observed_excerpts": [
+        "{\"relatedIdentifier\":\"10.5281/zenodo.705645\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"IsVersionOf\"}"
+      ],
+      "observed_projection_sha256": [
+        "a5f29555fc067497651bff8772647da5c9052a711b4ecb661378beb4fd4a2911"
+      ],
+      "source": "https://api.datacite.org/dois/10.5281/zenodo.60943",
+      "status": "unchanged"
+    },
+    {
+      "case_id": "zenodo-umap-release-concept-identity",
+      "comparison_kind": "relation_identifier_type_and_direction",
+      "detail": null,
+      "expected_projection_sha256": "ed2bf104d42bbe3a3f1dcd20c02f359bb65822e1082e1d9571e67b5d161d4f8b",
+      "expected_sha256": "ed2bf104d42bbe3a3f1dcd20c02f359bb65822e1082e1d9571e67b5d161d4f8b",
+      "field": "attributes.relatedIdentifiers[0]",
+      "observed_excerpts": [
+        "{\"relatedIdentifier\":\"10.5281/zenodo.60943\",\"relatedIdentifierType\":\"DOI\",\"relationType\":\"HasVersion\"}"
+      ],
+      "observed_projection_sha256": [
+        "ed2bf104d42bbe3a3f1dcd20c02f359bb65822e1082e1d9571e67b5d161d4f8b"
+      ],
+      "source": "https://api.datacite.org/dois/10.5281/zenodo.705645",
+      "status": "unchanged"
+    }
+  ],
+  "errored_cases": 6,
+  "errored_runs": 6,
+  "evaluation_scope": "seed_scoped_recall_unique_triple_precision",
+  "execution": {
+    "corpus_sha256": "b70780bfad4eb912927977e7dfc78a9deb3c8efab0754a5cdb6ecf56da285c95",
+    "evaluator": {
+      "name": "sci-resolve",
+      "version": "0.1.0"
+    },
+    "evidence_http_requests": 11,
+    "gold_modified": false,
+    "mode": "live",
+    "network_requests": 31,
+    "options": {
+      "depth": 0,
+      "max_nodes": 12,
+      "reverse": true
+    },
+    "predictor": {
+      "baseline": "federation",
+      "name": "sci-resolve",
+      "version": "0.1.0"
+    },
+    "resolver_http_requests": 20
+  },
+  "false_merges": 0,
+  "incomplete": true,
+  "known_edge_recall": 0.2,
+  "known_positive_edges": 10,
+  "mean_api_calls": 2.0,
+  "mean_latency_ms": 13395.1,
+  "note": "Agent-adjudicated corpus, not human-reviewed. Recall counts unique (seed, triple) targets; precision counts unique asserted triples across seeds. Every imported prediction requires a seed. Closed-candidate metrics filter resolver output to corpus pairs; retrieval metrics score all returned edges. Unlisted relations are unknown, not false. Confidence is supplied only by imported predictions. No claim of universal recall or general precision.",
+  "precision_adjudicated": 1.0,
+  "predictions": [
+    {
+      "confidence": null,
+      "evidence": [
+        {
+          "excerpt_sha256": "b14c11efa681c72ad2efa16b37fd90f7cdcbc896d304b03373366767fc26b6c6",
+          "field": "attributes.relatedIdentifiers[1]",
+          "source": "https://api.datacite.org/dois/10.5281/zenodo.22009399"
+        }
+      ],
+      "object": "https://doi.org/10.5281/zenodo.21711432",
+      "relation": "new_version_of",
+      "seed": "https://doi.org/10.5281/zenodo.22009399",
+      "subject": "https://doi.org/10.5281/zenodo.22009399"
+    },
+    {
+      "confidence": null,
+      "evidence": [
+        {
+          "excerpt_sha256": "620fb247840dfa3e2f913c76bd37930a89bece2eda7fccd44732c7b135673aa4",
+          "field": "attributes.relatedIdentifiers[0]",
+          "source": "https://api.datacite.org/dois/10.5281/zenodo.22009399"
+        }
+      ],
+      "object": "https://doi.org/10.5281/zenodo.21716211",
+      "relation": "new_version_of",
+      "seed": "https://doi.org/10.5281/zenodo.22009399",
+      "subject": "https://doi.org/10.5281/zenodo.22009399"
+    },
+    {
+      "confidence": null,
+      "evidence": [
+        {
+          "excerpt_sha256": "0ea2b26b1d9285245377e6a1679a143d12b203e41884c5a8e06a923351547d77",
+          "field": "attributes.relatedIdentifiers[2]",
+          "source": "https://api.datacite.org/dois/10.5281/zenodo.22009399"
+        },
+        {
+          "excerpt_sha256": "5db1b4fdec84de4988a8808ed2c32525d399f37d65041574813d9c25bdb59963",
+          "field": "attributes.relatedIdentifiers[4]",
+          "source": "https://api.datacite.org/dois/10.5281/zenodo.22009399"
+        }
+      ],
+      "object": "https://doi.org/10.5281/zenodo.21711431",
+      "relation": "version_of",
+      "seed": "https://doi.org/10.5281/zenodo.22009399",
+      "subject": "https://doi.org/10.5281/zenodo.22009399"
+    },
+    {
+      "confidence": null,
+      "evidence": [
+        {
+          "excerpt_sha256": "a5f29555fc067497651bff8772647da5c9052a711b4ecb661378beb4fd4a2911",
+          "field": "attributes.relatedIdentifiers[0]",
+          "source": "https://api.datacite.org/dois/10.5281/zenodo.60943"
+        }
+      ],
+      "object": "https://doi.org/10.5281/zenodo.705645",
+      "relation": "version_of",
+      "seed": "https://doi.org/10.5281/zenodo.60943",
+      "subject": "https://doi.org/10.5281/zenodo.60943"
+    },
+    {
+      "confidence": null,
+      "evidence": [
+        {
+          "excerpt_sha256": "08ba68efb83547d217ad89c72415d513e4023f939dd419d8f0d6f4c4f5fb6715",
+          "field": "doi",
+          "source": "https://api.github.com/repos/sourmash-bio/sourmash/contents/CITATION.cff"
+        }
+      ],
+      "object": "https://doi.org/10.5281/zenodo.11557883",
+      "relation": "declared_identifier",
+      "seed": "https://github.com/sourmash-bio/sourmash",
+      "subject": "https://github.com/sourmash-bio/sourmash"
+    },
+    {
+      "confidence": null,
+      "evidence": [
+        {
+          "excerpt_sha256": "53eb6055292094015ace74f608e79fb9ce54b868b4575869446309c533a689bf",
+          "field": "preferred-citation.doi",
+          "source": "https://api.github.com/repos/sourmash-bio/sourmash/contents/CITATION.cff"
+        }
+      ],
+      "object": "https://doi.org/10.21105/joss.06830",
+      "relation": "preferred_citation",
+      "seed": "https://github.com/sourmash-bio/sourmash",
+      "subject": "https://github.com/sourmash-bio/sourmash"
+    }
+  ],
+  "recovered_positive_edges": 2,
+  "retrieval": {
+    "adjudicated_identity_claims": 0,
+    "adjudicated_predictions": 2,
+    "ambiguous_predictions": 0,
+    "contradicted_predictions": 0,
+    "correct_predictions": 2,
+    "evidence_adjudication_coverage": 0.3333333333333333,
+    "evidence_precision_adjudicated": 1.0,
+    "evidence_supported_predictions": 2,
+    "evidence_unreviewed_predictions": 4,
+    "evidence_unsupported_predictions": 0,
+    "false_merge_rate_adjudicated": null,
+    "false_merges": 0,
+    "high_confidence_adjudicated_identity_claims": 0,
+    "high_confidence_false_merge_rate_adjudicated": null,
+    "high_confidence_false_merges": 0,
+    "high_confidence_identity_adjudication_coverage": null,
+    "high_confidence_identity_claims": 0,
+    "high_confidence_threshold": 0.9,
+    "high_confidence_unknown_identity_claims": 0,
+    "known_edge_recall": 0.2,
+    "known_positive_edges": 10,
+    "per_relation": {
+      "declared_identifier": {
+        "adjudicated_predictions": 0,
+        "contradicted_predictions": 0,
+        "correct_predictions": 0,
+        "known_edge_recall": null,
+        "known_positive_edges": 0,
+        "precision_adjudicated": null,
+        "recovered_positive_edges": 0,
+        "unknown_predictions": 1
+      },
+      "described_by": {
+        "adjudicated_predictions": 0,
+        "contradicted_predictions": 0,
+        "correct_predictions": 0,
+        "known_edge_recall": 0.0,
+        "known_positive_edges": 3,
+        "precision_adjudicated": null,
+        "recovered_positive_edges": 0,
+        "unknown_predictions": 0
+      },
+      "new_version_of": {
+        "adjudicated_predictions": 0,
+        "contradicted_predictions": 0,
+        "correct_predictions": 0,
+        "known_edge_recall": null,
+        "known_positive_edges": 0,
+        "precision_adjudicated": null,
+        "recovered_positive_edges": 0,
+        "unknown_predictions": 2
+      },
+      "preferred_citation": {
+        "adjudicated_predictions": 0,
+        "contradicted_predictions": 0,
+        "correct_predictions": 0,
+        "known_edge_recall": null,
+        "known_positive_edges": 0,
+        "precision_adjudicated": null,
+        "recovered_positive_edges": 0,
+        "unknown_predictions": 1
+      },
+      "repository_of": {
+        "adjudicated_predictions": 0,
+        "contradicted_predictions": 0,
+        "correct_predictions": 0,
+        "known_edge_recall": 0.0,
+        "known_positive_edges": 2,
+        "precision_adjudicated": null,
+        "recovered_positive_edges": 0,
+        "unknown_predictions": 0
+      },
+      "version_of": {
+        "adjudicated_predictions": 2,
+        "contradicted_predictions": 0,
+        "correct_predictions": 2,
+        "known_edge_recall": 0.4,
+        "known_positive_edges": 5,
+        "precision_adjudicated": 1.0,
+        "recovered_positive_edges": 2,
+        "unknown_predictions": 0
+      }
+    },
+    "precision_adjudicated": 1.0,
+    "prediction_adjudication_coverage": 0.3333333333333333,
+    "recovered_positive_edges": 2,
+    "returned_edges": 6,
+    "unknown_identity_claims": 0,
+    "unknown_predictions": 4,
+    "unsupported_claim_rate": 0.0
+  },
+  "runs": [
+    {
+      "api_calls": 1,
+      "elapsed_ms": 8019,
+      "errors": [
+        "datacite https://api.datacite.org/dois/10.5281/zenodo.11557883: transport_error (curl exit Some(28): curl: (28) Connection timed out after 8002 milliseconds)"
+      ],
+      "seed": "https://doi.org/10.5281/zenodo.11557883",
+      "truncated": false,
+      "unsupported_seed": false
+    },
+    {
+      "api_calls": 1,
+      "elapsed_ms": 2240,
+      "errors": [],
+      "seed": "https://doi.org/10.5281/zenodo.22009399",
+      "truncated": false,
+      "unsupported_seed": false
+    },
+    {
+      "api_calls": 1,
+      "elapsed_ms": 8025,
+      "errors": [
+        "datacite https://api.datacite.org/dois/10.5281/zenodo.23888768: transport_error (curl exit Some(28): curl: (28) Connection timed out after 8002 milliseconds)"
+      ],
+      "seed": "https://doi.org/10.5281/zenodo.23888768",
+      "truncated": false,
+      "unsupported_seed": false
+    },
+    {
+      "api_calls": 1,
+      "elapsed_ms": 2074,
+      "errors": [],
+      "seed": "https://doi.org/10.5281/zenodo.60943",
+      "truncated": false,
+      "unsupported_seed": false
+    },
+    {
+      "api_calls": 1,
+      "elapsed_ms": 8017,
+      "errors": [
+        "datacite https://api.datacite.org/dois/10.5281/zenodo.800648: transport_error (curl exit Some(28): curl: (28) Connection timed out after 8002 milliseconds)"
+      ],
+      "seed": "https://doi.org/10.5281/zenodo.800648",
+      "truncated": false,
+      "unsupported_seed": false
+    },
+    {
+      "api_calls": 3,
+      "elapsed_ms": 16878,
+      "errors": [
+        "github https://api.github.com/repos/rvandewater/recipies: transport_error (curl exit Some(28): curl: (28) Connection timed out after 8002 milliseconds)",
+        "datacite_reverse https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%22https%3A%2F%2Fgithub.com%2Frvandewater%2Frecipies%22+OR+url%3A%22https%3A%2F%2Fgithub.com%2Frvandewater%2Frecipies%22&page%5Bsize%5D=25: transport_error (curl exit Some(28): curl: (28) Connection timed out after 8002 milliseconds)"
+      ],
+      "seed": "https://github.com/rvandewater/recipies",
+      "truncated": false,
+      "unsupported_seed": false
+    },
+    {
+      "api_calls": 3,
+      "elapsed_ms": 23625,
+      "errors": [
+        "github_cff https://api.github.com/repos/sebllns/kmhelpers/contents/CITATION.cff: transport_error (curl exit Some(28): curl: (28) Connection timed out after 8003 milliseconds)",
+        "datacite_reverse https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%22https%3A%2F%2Fgithub.com%2Fsebllns%2Fkmhelpers%22+OR+url%3A%22https%3A%2F%2Fgithub.com%2Fsebllns%2Fkmhelpers%22&page%5Bsize%5D=25: transport_error (curl exit Some(28): curl: (28) Connection timed out after 8002 milliseconds)"
+      ],
+      "seed": "https://github.com/sebllns/kmhelpers",
+      "truncated": false,
+      "unsupported_seed": false
+    },
+    {
+      "api_calls": 3,
+      "elapsed_ms": 17230,
+      "errors": [
+        "github https://api.github.com/repos/smythlab/limma: transport_error (curl exit Some(28): curl: (28) Connection timed out after 8002 milliseconds)"
+      ],
+      "seed": "https://github.com/smythlab/limma",
+      "truncated": false,
+      "unsupported_seed": false
+    },
+    {
+      "api_calls": 3,
+      "elapsed_ms": 22245,
+      "errors": [],
+      "seed": "https://github.com/sourmash-bio/sourmash",
+      "truncated": false,
+      "unsupported_seed": false
+    },
+    {
+      "api_calls": 3,
+      "elapsed_ms": 25598,
+      "errors": [],
+      "seed": "https://github.com/thelovelab/deseq2",
+      "truncated": false,
+      "unsupported_seed": false
+    }
+  ],
+  "schema_version": "sci-resolve-benchmark/0.1",
+  "total_api_calls": 20,
+  "total_cases": 12,
+  "unique_seeds": 10,
+  "unknown_predictions": 4,
+  "unsupported_seeds": 0
+}

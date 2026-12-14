@@ -8,3 +8,4 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
       - run: cargo test --locked
       - run: cargo fmt --check
+      - run: cargo run --locked -- benchmark benchmark/cases.jsonl --frozen > benchmark-report.json

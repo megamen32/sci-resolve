@@ -1,0 +1,20 @@
+{"name":"NumPy","seed":"https://github.com/numpy/numpy"}
+{"name":"SciPy","seed":"https://github.com/scipy/scipy"}
+{"name":"pandas","seed":"https://github.com/pandas-dev/pandas"}
+{"name":"Astropy","seed":"https://github.com/astropy/astropy"}
+{"name":"scikit-learn","seed":"https://github.com/scikit-learn/scikit-learn"}
+{"name":"SAMtools","seed":"https://github.com/samtools/samtools"}
+{"name":"BCFtools","seed":"https://github.com/samtools/bcftools"}
+{"name":"HTSlib","seed":"https://github.com/samtools/htslib"}
+{"name":"BEDTools","seed":"https://github.com/arq5x/bedtools2"}
+{"name":"Bowtie2","seed":"https://github.com/BenLangmead/bowtie2"}
+{"name":"DESeq2","seed":"https://github.com/thelovelab/DESeq2"}
+{"name":"Seurat","seed":"https://github.com/satijalab/seurat"}
+{"name":"ggplot2","seed":"https://github.com/tidyverse/ggplot2"}
+{"name":"DifferentialEquations.jl","seed":"https://github.com/SciML/DifferentialEquations.jl"}
+{"name":"Flux.jl","seed":"https://github.com/FluxML/Flux.jl"}
+{"name":"JuMP.jl","seed":"https://github.com/jump-dev/JuMP.jl"}
+{"name":"LAMMPS","seed":"https://github.com/lammps/lammps"}
+{"name":"GROMACS","seed":"https://github.com/gromacs/gromacs"}
+{"name":"arXiv versioned paper","seed":"arXiv:1706.03762v7","expected":[{"subject":"arXiv:1706.03762v7","relation":"version_of","object":"arXiv:1706.03762"}]}
+{"name":"arXiv DataCite DOI","seed":"10.48550/arXiv.1706.03762"}

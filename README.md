@@ -1,18 +1,22 @@
 # sci-resolve
 
-Experimental Rust CLI and library for evidence-first scholarly software identity
-resolution. An identifier is not an equivalence class: a repository, DOI,
-preprint version, software release and citation may describe different objects.
+An evidence-backed benchmark for scholarly software identity, with an
+experimental Rust CLI and library as its first reference resolver. A repository,
+DOI, preprint version, software release and citation can describe different
+objects. The benchmark measures typed relations without collapsing them into
+one identity.
 
 ## Run
 
-Requires stable Rust and curl. No database, LLM, account, token or server.
+Requires stable Rust; live requests also require curl. Once built, the frozen
+benchmark runs without network access. No database, LLM, account, token or server.
 
     cargo test --locked
     cargo run --locked -- resolve https://github.com/samtools/samtools --depth 1
     cargo run --locked -- resolve arXiv:1706.03762v7 --depth 1
     cargo run --locked -- resolve 10.48550/arXiv.1706.03762
-    cargo run --locked -- benchmark benchmark/cases.jsonl --depth 0 > results.json
+    cargo run --locked -- benchmark benchmark/cases.jsonl --frozen > results.json
+    cargo run --locked -- benchmark benchmark/cases.jsonl --live > live-results.json
 
 JSON output contains typed nodes, claims, source endpoint, exact metadata field,
 raw evidence, observed status and timestamp. Explicit source assertions are
@@ -38,13 +42,38 @@ Only recognized identifier types are retained; unsupported links are not fetched
 
 ## Benchmark
 
-20 smoke seeds and one version relation; not an independently curated identity
-gold corpus. No precision, false-merge rate or overall recall claim. The runner
-supports explicit expected edges and reports known-edge recall when available.
-Offline tests cover parsing, exact reverse filtering, relation direction,
-version distinction, failure reporting and traversal limits.
+Benchmark v0.1 contains **12 source-checked cases: 10 positive relations and two
+negative checks against collapsing distinct version/concept objects**. Evidence
+comes from Bioconductor, JOSS and DataCite/Zenodo, with source URLs, exact fields,
+capture dates, license scope and SHA-256 hashes. Review is explicitly marked as
+agent adjudication; this is not a human-reviewed or representative gold corpus.
 
-Next: curate a real gold corpus, measure source-only baselines, add package
-registries and Software Heritage if evidence supports continuing the project.
-The program does not yet resolve package IDs, SWHIDs, commit IDs, or releases
-as separate input types. No MCP or UI. MIT license.
+Frozen runs replay 25 minimal HTTP response snapshots through the existing
+provider parsers and resolver. Live runs repeat requests and check changes in
+the cited evidence separately from retrieval failures. The old 20 smoke seeds
+are preserved in `benchmark/smoke-seeds.jsonl` as historical input.
+
+    cargo run --locked -- benchmark benchmark/cases.jsonl --frozen --baseline datacite
+    cargo run --locked -- benchmark benchmark/cases.jsonl --frozen --baseline github
+    cargo run --locked -- benchmark benchmark/cases.jsonl --frozen --baseline crossref
+    cargo run --locked -- benchmark benchmark/cases.jsonl --predictions predictions.jsonl
+
+Reports separate candidate-pair evaluation from open-world retrieval and include
+known-edge recall, adjudicated precision, false merges, abstentions, unsupported
+claims and evidence coverage. Unlisted relations remain unknown. Undefined
+ratios are `null`; zero identity claims do not establish a zero false-merge rate.
+The built-in resolver supplies no calibrated confidence, so high-confidence
+quality cannot be inferred. Importing an external participant's predictions
+does not launch or pay for an LLM.
+
+The first frozen comparison recovers 5 of 10 positive targets with federation
+and the same 5 with DataCite alone; federation uses 20 replayed HTTP requests
+against DataCite's 10. See [the recorded comparison](benchmark/baseline-results.json)
+and [the corpus, scoring rules and limitations](benchmark/README.md). The pilot
+does not measure universal recall or justify continuing/killing the resolver
+on its own. Broader coverage and independent review come before those decisions.
+
+No new providers were added for the benchmark. The resolver does not yet accept
+package IDs, SWHIDs, commits or releases as distinct input types; the corpus can
+represent those identifiers without pretending the resolver supports them.
+No MCP or UI. Code is MIT licensed; evidence retains its stated source license.
