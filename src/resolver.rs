@@ -43,6 +43,15 @@ pub fn lookup<F: Fetch>(http: &F, id: &Id, options: Options) -> Batch {
     }
 }
 pub fn resolve<F: Fetch>(http: &F, seed: Id, options: Options) -> EvidenceGraph {
+    resolve_with_lookup(seed, options, |id| lookup(http, id, options))
+}
+
+/// Share the same traversal limits with source-only benchmark participants.
+pub fn resolve_with_lookup(
+    seed: Id,
+    options: Options,
+    mut lookup_node: impl FnMut(&Id) -> Batch,
+) -> EvidenceGraph {
     let mut graph = EvidenceGraph::new(seed.clone());
     let mut queue = VecDeque::from([(seed, 0usize)]);
     while let Some((id, depth)) = queue.pop_front() {
@@ -54,7 +63,7 @@ pub fn resolve<F: Fetch>(http: &F, seed: Id, options: Options) -> EvidenceGraph 
             break;
         }
         graph.visited.insert(id.clone());
-        let batch = lookup(http, &id, options);
+        let batch = lookup_node(&id);
         if depth < options.depth {
             // Follow only claims touching the current node. Reverse lookup may
             // also return other claims for a matched record; retain them but
